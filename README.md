@@ -1,9 +1,6 @@
 <!-- ========== ANIMATED HEADER ========== -->
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:3B0764,100:06B6D4&height=220&section=header&text=SIGNUP%20%26%20LOGIN&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Authentication%20%7C%20Form%20Validation&descAlignY=58&descSize=17"/>
-
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2500&pause=700&color=A855F7&center=true&vCenter=true&width=650&lines=WELCOME+TO+MY+PROJECT;SMART+FORM+VALIDATION;BUILT+WITH+HTML+CSS+%26+JAVASCRIPT;CODE.+CREATE.+INNOVATE." />
 
 <br/>
