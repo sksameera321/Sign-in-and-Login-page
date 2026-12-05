@@ -90,22 +90,10 @@ This project focuses on improving user experience through JavaScript validation,
 - Input Validation
 - CSS Class Manipulation
 - Error Handling
+- --
+-
 
----
-
-## ◈ 07 — PROJECT PREVIEW
-
-<div align="center">
-
-<!-- Upload your screenshot as screenshot.png -->
-
-<img src="screenshot.png" width="85%" alt="Signup and Login Project Preview"/>
-
-</div>
-
----
-
-## ◈ 08 — FUTURE UPGRADES
+## ◈ 07 — FUTURE UPGRADES
 
 - [ ] Backend Authentication
 - [ ] Database Integration
